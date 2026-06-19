@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FUTA TEAM — Dota 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="particles" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a href="#hero" class="nav-logo">
+      <img src="assets/logo.png" alt="FUTA TEAM" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#roster">Состав</a></li>
+      <li><a href="#video">Видео</a></li>
+    </ul>
+  </nav>
+
+  <header id="hero" class="hero">
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <img src="assets/logo.png" alt="FUTA TEAM" class="hero-logo" />
+        <div class="hero-logo-glow"></div>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-main">FUTA</span>
+        <span class="hero-title-sub">TEAM</span>
+      </h1>
+      <p class="hero-tagline">Dota 2 · Competitive · Unstoppable</p>
+      <a href="#roster" class="hero-cta">Наш состав</a>
+    </div>
+    <div class="hero-streaks" aria-hidden="true"></div>
+  </header>
+
+  <section id="roster" class="roster">
+    <div class="section-header">
+      <span class="section-label">Lineup</span>
+      <h2 class="section-title">Состав команды</h2>
+    </div>
+
+    <div class="roster-grid">
+      <article class="player-card player-card--captain">
+        <div class="player-pos">Pos 2 · Mid</div>
+        <div class="player-role-badge">Капитан</div>
+        <h3 class="player-name">мистер окак</h3>
+        <p class="player-desc">Центр карты, контроль темпа игры</p>
+        <div class="player-accent"></div>
+      </article>
+
+      <article class="player-card">
+        <div class="player-pos">Pos 1 · Carry</div>
+        <h3 class="player-name">деревенский</h3>
+        <p class="player-desc">Основной керри, late game carry</p>
+        <div class="player-accent"></div>
+      </article>
+
+      <article class="player-card">
+        <div class="player-pos">Pos 3 · Offlane</div>
+        <h3 class="player-name">Машинок_Зажитыч</h3>
+        <p class="player-desc">Тройка, инициация и давление</p>
+        <div class="player-accent"></div>
+      </article>
+
+      <article class="player-card">
+        <div class="player-pos">Pos 4 · Soft Support</div>
+        <h3 class="player-name">farmid1n</h3>
+        <p class="player-desc">Роум, контроль и помощь линиям</p>
+        <div class="player-accent"></div>
+      </article>
+
+      <article class="player-card">
+        <div class="player-pos">Pos 5 · Hard Support</div>
+        <h3 class="player-name">зямипошка</h3>
+        <p class="player-desc">Пятая позиция, вижн и спасение</p>
+        <div class="player-accent"></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="video" class="video-section">
+    <div class="section-header">
+      <span class="section-label">Highlights</span>
+      <h2 class="section-title">Наши моменты</h2>
+    </div>
+    <div class="video-wrap">
+      <video controls poster="assets/logo.png" preload="metadata">
+        <source src="assets/team-video.mp4" type="video/mp4" />
+        Ваш браузер не поддерживает видео.
+      </video>
+      <div class="video-border"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <img src="assets/logo.png" alt="" class="footer-logo" />
+    <p class="footer-text">FUTA TEAM · Dota 2 · 2026</p>
+    <p class="footer-motto">Глаза горят — играем до конца</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
